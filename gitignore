@@ -1,0 +1,9 @@
+# API key वाली फ़ाइल — कभी upload मत करना!
+.env
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
